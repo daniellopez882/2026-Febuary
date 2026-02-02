@@ -25,3 +25,4 @@ Feb 2 2026 | commit 1 | perf: cache repeated calculations
 Feb 2 2026 | commit 2 | feat: add logging support
 Feb 2 2026 | commit 3 | fix: correct off-by-one error
 Feb 2 2026 | commit 4 | refactor: split large function
+Feb 2 2026 | commit 5 | docs: add usage examples
