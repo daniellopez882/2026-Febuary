@@ -129,3 +129,4 @@ Feb 6 2026 | commit 17 | chore: update dependencies
 Feb 6 2026 | commit 18 | perf: optimise loop performance
 Feb 6 2026 | commit 19 | feat: implement data validation
 Feb 6 2026 | commit 20 | fix: handle null pointer exception
+Feb 6 2026 | commit 21 | refactor: extract helper method
