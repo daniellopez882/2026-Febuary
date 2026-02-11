@@ -233,3 +233,4 @@ Feb 11 2026 | commit 9 | test: improve test coverage
 Feb 11 2026 | commit 10 | chore: update .gitignore
 Feb 11 2026 | commit 11 | perf: cache repeated calculations
 Feb 11 2026 | commit 12 | feat: add logging support
+Feb 11 2026 | commit 13 | fix: correct off-by-one error
