@@ -352,3 +352,4 @@ Feb 16 2026 | commit 17 | style: apply consistent formatting
 Feb 16 2026 | commit 18 | test: improve test coverage
 Feb 16 2026 | commit 19 | chore: update .gitignore
 Feb 16 2026 | commit 20 | perf: cache repeated calculations
+Feb 16 2026 | commit 21 | feat: add logging support
