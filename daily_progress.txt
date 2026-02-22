@@ -475,3 +475,4 @@ Feb 22 2026 | commit 5 | perf: cache repeated calculations
 Feb 22 2026 | commit 6 | feat: add logging support
 Feb 22 2026 | commit 7 | fix: correct off-by-one error
 Feb 22 2026 | commit 8 | refactor: split large function
+Feb 22 2026 | commit 9 | docs: add usage examples
